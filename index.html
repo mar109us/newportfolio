@@ -9,13 +9,46 @@
       <link
          rel="stylesheet"
          href="style.css" />
+      <script
+         src="github.js"
+         defer></script>
    </head>
    <body>
-      <div class="flex column">
-         <h1 class="flex justify-right">MARTINIUS</h1>
-         <h1 class="flex justify-right">KARLSEN</h1>
+      <nav class="flex justify-between padding black sticky">
+         <a href="#projects" class="underline"><h3>PROJECTS</h3></a>
+         <a href="#events" class="underline"><h3>EVENTS</h3></a>
+         <a href="#github" class="underline"><h3>GITHUB</h3></a>
+         <a href="#linkedin" class="underline"><h3>LINKEDIN</h3></a>
+      </nav>
+      <div>
+         <div class="flex justify-center">
+            <div class="flex justify-evenly gap2">
+               <h1>M</h1>
+               <h1>A</h1>
+               <h1>R</h1>
+               <h1>T</h1>
+               <h1>I</h1>
+               <h1>N</h1>
+               <h1>I</h1>
+               <h1>U</h1>
+               <h1>S</h1>
+            </div>
+         </div>
+         <div class="flex justify-center">
+            <div class="flex justify-between gap2">
+               <h1>K</h1>
+               <h1>A</h1>
+               <h1>R</h1>
+               <h1>L</h1>
+               <h1>S</h1>
+               <h1>E</h1>
+               <h1>N</h1>
+            </div>
+         </div>
       </div>
-      <div class="flex column black padding gap">
+      <div
+         id="projects"
+         class="flex column black padding gap">
          <h2 class="flex justify-center">PROJECTS</h2>
          <div class="flex row wrap justify-evenly gap">
             <a
@@ -23,6 +56,7 @@
                target="_blank"
                rel="noopener"
                class="flex column link justify-between">
+               <span class="visit">visit <span class="arrow">➚</span></span>
                <h3 class="flex justify-center">Moon</h3>
                <p>
                   Find optimal areas on the moon for setting up bases, code uses NASA datasets to
@@ -37,6 +71,7 @@
                target="_blank"
                rel="noopener"
                class="flex column link justify-between">
+               <span class="visit">visit <span class="arrow">➚</span></span>
                <h3 class="flex justify-center">Draw</h3>
                <p>Draw pixels together on a persistent canvas</p>
                <img
@@ -48,6 +83,7 @@
                target="_blank"
                rel="noopener"
                class="flex column link justify-between">
+               <span class="visit">visit <span class="arrow">➚</span></span>
                <h3 class="flex justify-center">Portfolio</h3>
                <p>Previous portfolio, a 2D bento system with only HTML and CSS.</p>
                <p>Inspired by Piet Mondrian</p>
@@ -60,6 +96,7 @@
                target="_blank"
                rel="noopener"
                class="flex column link justify-between">
+               <span class="visit">visit <span class="arrow">➚</span></span>
                <h3 class="flex justify-center">Windows XP</h3>
                <p>
                   Windows XP emulation with moving windows, functional text editor, flappy bird and
@@ -71,58 +108,122 @@
             </a>
          </div>
       </div>
-      <div class="flex column justify-center gap padding">
+      <div
+         id="events"
+         class="flex column justify-center gap padding">
          <h2 class="flex justify-center">EVENTS</h2>
          <div class="flex row wrap justify-evenly gap">
-            <div>
+            <div class="w50">
                <h3 class="flex justify-center padding black">PRESENTATIONS</h3>
                <h4><b>Presentation</b></h4>
                <p>Tekna</p>
-               <p>NASA Space Apps challenge</p>
-               <p class="flex justify-right">15 November 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>NASA Space Apps challenge</p>
+                  <p>15 November 2026</p></span
+               >
+               <hr />
                <h4><b>Interview & Presentation</b></h4>
-               <p>Get Academy</p>
-               <p class="flex justify-right">25 November 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>Get Academy</p>
+                  <p>25 November 2026</p></span
+               >
+               <hr />
                <h4><b>Presentation</b></h4>
                <p>Drammen Teknologiforum</p>
-               <p>Show & tell</p>
-               <p class="flex justify-right">26 November 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>Show & tell</p>
+                  <p>26 November 2026</p></span
+               >
+               <hr />
             </div>
-            <div>
+            <div class="w50">
                <h3 class="flex justify-center padding black">SEMINARS</h3>
                <h4><b>Microsoft Build //localhost:Oslo</b></h4>
-               <p>Azure AI services</p>
-               <p class="flex justify-right">24 June 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>Azure AI services</p>
+                  <p>24 June 2026</p></span
+               >
+               <hr />
                <h4><b>JavaBin Julemøte</b></h4>
-               <p>Agentic workflow</p>
-               <p class="flex justify-right">2 December 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>Agentic workflow</p>
+                  <p>2 December 2026</p></span
+               >
+               <hr />
                <h4><b>AI & MLOps Oslo</b></h4>
-               <p>Year-End Julebord</p>
-               <p class="flex justify-right">10 December 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>Year-End Julebord</p>
+                  <p>10 December 2026</p></span
+               >
+               <hr />
                <h4><b>Agentbrew</b></h4>
                <p>Slik bruker vi agenter</p>
-               <p>hjemme og på jobben</p>
-               <p class="flex justify-right">15 December 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>hjemme og på jobben</p>
+                  <p>15 December 2026</p></span
+               >
+
+               <hr />
             </div>
-            <div>
+            <div class="w50 gap">
                <h3 class="flex justify-center padding black">HACKATHONS</h3>
                <h4><b>Tekna</b></h4>
-               <p>Data science | Machine learning</p>
-               <p class="flex justify-right">26 September 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>Data science | Machine learning</p>
+                  <p>26 September 2026</p></span
+               >
+               <hr />
                <h4><b>Tekna</b></h4>
                <p>NASA Space Apps challenge</p>
-               <p>4th place</p>
-               <p class="flex justify-right">14 - 15 November 2026</p>
-               <hr>
+               <span class="flex justify-between"
+                  ><p>4th place</p>
+                  <p>14 - 15 November 2026</p></span
+               >
+               <hr />
             </div>
+         </div>
+      </div>
+      <div
+         id="github"
+         class="flex column justify-center gap padding black">
+         <h2 class="flex justify-center">GITHUB</h2>
+         <div class="flex row wrap justify-evenly gap">
+            <section
+               id="github-stats"
+               class="w50">
+               <p>Loading GitHub stats...</p>
+            </section>
+         </div>
+         <a
+            class="underline"
+            href="https://github.com/mar109us"
+            target="_blank"
+            rel="noopener"
+            ><h3 class="flex justify-center">Go to GitHub</h3></a
+         >
+      </div>
+      <div
+         id="linkedin"
+         class="flex column justify-center gap padding">
+         <h2 class="flex justify-center">LINKEDIN</h2>
+         <div class="flex row wrap justify-evenly gap">
+            <section class="w50">
+               <div class="flex column align-center gap-small profile">
+                  <img
+                     class="avatar"
+                     src="https://avatars.githubusercontent.com/u/1452283?v=4"
+                     alt="Portrait of Martinius Karlsen" />
+                  <h4><b>Martinius Karlsen</b></h4>
+                  <p>Web dev student | Pharma background: lab analysis, automated manufacturing, GMP/GDP, sensitive patient data handling</p>
+                  <p>Drammen, Viken, Norway</p>
+                  <a
+                     class="profile-link underline"
+                     href="https://www.linkedin.com/in/ionide/"
+                     target="_blank"
+                     rel="noopener"
+                     ><h3>Go to LinkedIn</h3></a
+                  >
+               </div>
          </div>
       </div>
    </body>
